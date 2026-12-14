@@ -240,18 +240,18 @@ web-security-labs/
 ├── xss/
 │   ├── images/
 │   └── Write-ups de Cross-Site Scripting
-├── information disclosure/
+├── information-disclosure/
 │   └── Write-ups de Information Disclosure
-├── Broken Authentication/
+├── broken-authentication/
 │   ├── images/
 │   └── Write-ups de falhas de autenticação
 ├── access-control/
 │   ├── images/
 │   └── Write-ups de falhas de controle de acesso
-├── SSRF/
+├── ssrf/
 │   ├── images/
 │   └── Write-ups de SSRF
-├── XXE/
+├── xxe/
 │   ├── images/
 │   └── Write-ups de XXE
 ├── file-upload/
