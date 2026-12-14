@@ -101,16 +101,6 @@ Foi possível ignorar o filtro original da aplicação e visualizar produtos ocu
 
 ---
 
-## Screenshot
-
-> Adicionar print do lab resolvido / payload funcionando
-
-```md
-![Lab Solved](../../screenshots/sql-injection/retrieve-hidden-data-solved.png)
-```
-
----
-
 ## Impacto
 
 Uma vulnerabilidade SQL Injection pode permitir:
